@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joy Pascual Dental Clinic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/ToothLogo.png" type="image/x-icon">
+    <link rel="stylesheet" href="servicestyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<header>
+<!-- COPY PASTE LAGI TO KASI SAME LANG NAV LINKS-->
+<div class="header-container">
+        <div class="logo">
+            <img src="images/ToothJPDC.png" alt="Joy Pascual Dental Clinic">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="userHomePage.php">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Services <i class ="fas fa-chevron-down" style = "font-size: 12px; margin-left:5px"></i></a>
+                    <div class="dropdown-content">
+                        <a href="userModel.php">Teeth Model</a>
+                        <a href="service1.php">Esthetic Dentistry</a>
+                        <a href="service2.php">Prosthodontic Treatment</a>
+                        <a href="service3.php">Orthodontic Treatment</a>
+                        <a href="service4.php">Teeth Extraction</a>
+                    </div>
+                </li>
+                <li><a href="userPage.php">Account</a></li>
+            </ul>
+        </nav>
+        <a href="userBooking.php" class="appointment-btn">Book an Appointment</a>
+    </div>
+</header>
+
+<!-- New Section for Video and Description -->
+<section class="intro-section">
+    <div class="intro-container">
+    <iframe width="600" height="350" src="https://www.youtube.com/embed/zETq5LK7E7w?si=mtxDlXo8pro4hifl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="intro-description">
+            <h2>Prosthodontic Treatment - Dentures</h2>
+            <p>A restorative dental solution designed to replace missing teeth, improving both function and appearance by providing natural-looking artificial teeth.</p>
+            <p>This treatment restores the ability to eat, speak, and smile with confidence, while enhancing oral health and facial structure.</p>
+            <a href="userBooking.php" class="make-appointment-btn">Make an Appointment</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Useful Links</h3>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <a href="#">Contact Form</a>
+            <a href="#">FAQ</a>
+        </div>
+        <div class="footer-column newsletter">
+            <h3>Newsletter</h3>
+            <input type="email" placeholder="Enter your email">
+            <button><b>Subscribe</b></button>
+            <div class="social-links">
+                <a href="#"><img src="images/FBLOGO.png" alt="Facebook"></a>
+                <a href="#"><img src="images/IGLOGO.png" alt="Instagram"></a>
+            </div>
+            <p>Mobile: 0912-345-6789</p>
+            <p>Email: jpdc@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <img src="images/ToothJPDCWhite.png" alt="Joy Pascual Dental Clinic">
+        <div class="footer-bottom-links">
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+        </div>
+        <p>All Rights Reserved ©2024 Joy Pascual Dental Clinic</p>
+    </div>
+</footer>
+</body>
+</html>
